@@ -7,7 +7,7 @@
 
 NeusymBridge Workshop @ AAAI 2026
 
-[**Paper (PDF)**](https://cerussite0.github.io/Uncovering-Algebraic-Structure-in-Bilinear-MLPs/paper.pdf) · [**Project page**](https://cerussite0.github.io/Uncovering-Algebraic-Structure-in-Bilinear-MLPs/) · [**Follow-up paper**](https://arxiv.org/abs/2602.05635) · [**Citation**](#citation)
+[**Paper (PDF)**](https://cerussite0.github.io/Uncovering-Algebraic-Structure-in-Bilinear-MLPs/paper.pdf) · [**Follow-up paper**](https://arxiv.org/abs/2602.05635) · [**Citation**](#citation)
 
 </div>
 
